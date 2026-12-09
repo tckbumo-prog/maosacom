@@ -32,7 +32,7 @@ A web app (installable on phones as a PWA) that brings the Commercial area's wor
 | **Reports** | PDF and Word documents generated in the browser (vouchers, letters, survey reports) and Excel exports |
 | **Training & news** | Training manuals, news, notices bell, user and level management, change history |
 
-The carrier, unit and operator catalogs are loaded from — and kept in sync with — my separate **Transportistas** PostgreSQL database (its own case study, coming soon).
+The carrier, unit and operator catalogs are loaded from, and kept in sync with, my separate [**Transportistas DB**](https://github.com/tckbumo-prog/maosa-transportistas-db): MAOSA's first formal carrier registry, with its own case study.
 
 ## Architecture
 

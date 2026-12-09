@@ -32,7 +32,7 @@ Una aplicación web (que también se instala en el celular como PWA) que reúne 
 | **Reportes** | Documentos PDF y Word que se generan en el navegador (vales, cartas, reportes de encuesta) y exportaciones a Excel |
 | **Capacitación y noticias** | Manuales de capacitación, noticias, campana de avisos, administración de usuarios y niveles, historial de cambios |
 
-Los catálogos de transportistas, unidades y operadores se cargaron desde mi base de datos **Transportistas** (PostgreSQL) y se siguen alimentando de ella. Esa base tendrá su propio caso de estudio.
+Los catálogos de transportistas, unidades y operadores se cargaron desde mi base de datos [**Transportistas**](https://github.com/tckbumo-prog/maosa-transportistas-db) (PostgreSQL) y se siguen alimentando de ella. Esa base tiene su propio caso de estudio.
 
 ## Arquitectura
 
